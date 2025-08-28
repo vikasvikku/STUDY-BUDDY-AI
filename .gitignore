@@ -1,0 +1,6 @@
+logs/
+venv/
+.env
+LLMOPS_3.egg-info/
+results/
+__pycache__/
